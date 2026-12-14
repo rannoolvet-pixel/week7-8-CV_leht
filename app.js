@@ -1,5 +1,5 @@
 const images = ['1.jpg', '2.jpg', '3.jpg',];
-const targetImage = document.querySelector('.profile-image img');
+const targetImage = document.querySelector('.profile-I mage img');
 
 let index = 0;
 
@@ -10,4 +10,4 @@ if (targetImage) {
     index = (index + 1) % images.length;
     targetImage.src = 'Images/' + images[index];
   });
-}
+} 
