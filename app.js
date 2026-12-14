@@ -1,5 +1,5 @@
 const images = ['1.jpg', '2.jpg', '3.jpg',];
-const targetImage = document.querySelector('.profile-I mage img');
+const targetImage = document.querySelector('.profile-Image img');
 
 let index = 0;
 
